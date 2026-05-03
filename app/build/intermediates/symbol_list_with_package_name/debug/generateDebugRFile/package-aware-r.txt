@@ -196,6 +196,7 @@ id iv_cast_photo
 id iv_location_arrow
 id iv_logo
 id iv_movie_poster
+id llCinemaLocation
 id llComingSoonCards
 id llEmptyState
 id llFilterChips
@@ -292,6 +293,7 @@ id tv_app_name
 id tv_cast_character
 id tv_cast_name
 id tv_cinema
+id tv_cinema_name
 id tv_date
 id tv_day_name
 id tv_day_number
@@ -317,6 +319,7 @@ layout activity_all_movies
 layout activity_auth
 layout activity_booking
 layout activity_cinema_detail
+layout activity_cinema_list
 layout activity_film_details
 layout activity_forgot_password
 layout activity_login

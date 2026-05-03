@@ -41,10 +41,16 @@
         android:testOnly="true"
         android:theme="@style/Theme.Skynie" >
         <activity
+            android:name="com.example.skynie.CinemaListActivity"
+            android:exported="false" />
+        <activity
             android:name="com.example.skynie.views.CinemaDetailActivity"
             android:exported="false" />
         <activity
             android:name="com.example.skynie.views.MovieSearchActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.skynie.views.CinemaListActivity"
             android:exported="false" />
         <activity
             android:name="com.example.skynie.views.MainActivity"

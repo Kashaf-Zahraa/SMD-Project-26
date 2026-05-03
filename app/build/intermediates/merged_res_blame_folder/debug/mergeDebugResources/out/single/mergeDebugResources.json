@@ -108,6 +108,10 @@
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\layout\\item_coming_soon_card.xml"
     },
     {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\layout_activity_cinema_list.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\layout\\activity_cinema_list.xml"
+    },
+    {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_ic_notifications.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\ic_notifications.xml"
     },
@@ -404,10 +408,6 @@
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\ic_location_pin.xml"
     },
     {
-        "merged": "com.example.skynie.app-debug-55:/layout_activity_main.xml.flat",
-        "source": "com.example.skynie.app-main-57:/layout/activity_main.xml"
-    },
-    {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_featured_banner.png.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\featured_banner.png"
     },
@@ -536,6 +536,10 @@
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\joker_poster.jpg"
     },
     {
+        "merged": "com.example.skynie.app-debug-55:/layout_activity_auth.xml.flat",
+        "source": "com.example.skynie.app-main-57:/layout/activity_auth.xml"
+    },
+    {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_circle_transparent_bg.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\circle_transparent_bg.xml"
     },
@@ -544,12 +548,12 @@
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
     },
     {
-        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\layout_activity_movie_search.xml.flat",
-        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\layout\\activity_movie_search.xml"
-    },
-    {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\layout_item_screen_details.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\layout\\item_screen_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\layout_activity_movie_search.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\layout\\activity_movie_search.xml"
     },
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\layout_activity_signup.xml.flat",

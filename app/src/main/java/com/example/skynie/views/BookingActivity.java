@@ -54,12 +54,14 @@ public class BookingActivity extends AppCompatActivity {
     LinearLayout llCinemaLocation;
     ProgressBar progressBar;
 
-    String movieId, movieTitle, moviePoster, movieBackdrop, movieRating, movieDuration, movieDescription;
-    String trailerUrl, pgRating, language;
-
-    // ✅ Selected cinema variables (default c1)
-    private String selectedCinemaId = "c1";
-    private String selectedCinemaName = "";
+    String movieId, movieTitle, moviePoster, movieBackdrop,
+            movieRating, movieDuration, movieDescription;
+    String cinemaName         = "";
+    String trailerUrl         = "";
+    String pgRating           = "";
+    String language           = "";
+    String selectedCinemaId   = "c1";
+    String selectedCinemaName = "";
 
     List<HallShowTime> hallShowTimes = new ArrayList<>();
     List<Hall>         halls         = new ArrayList<>();
@@ -83,36 +85,63 @@ public class BookingActivity extends AppCompatActivity {
         setupClickListeners();
     }
 
-    private void init() {
-        main = findViewById(R.id.main);
-        btnBack = findViewById(R.id.btn_back);
-        rvDays = findViewById(R.id.rv_days);
-        rvFormats = findViewById(R.id.rv_formats);
-        rvShowTimes = findViewById(R.id.rv_show_times);
-        ivMoviePoster = findViewById(R.id.iv_movie_poster);
-        tvMovieTitle = findViewById(R.id.tv_movie_title);
-        tvDuration = findViewById(R.id.tv_duration);
-        btnTrailer = findViewById(R.id.btn_trailer);
-        progressBar = findViewById(R.id.progressBar);
+    // ✅ KEY FIX: yeh method add kiya — CLEAR_TOP flag purani Activity
+    // ko reuse karta hai, is wajah se onCreate dobara nahi chalta.
+    // onNewIntent() tab call hota hai jab same Activity ko naya intent milta hai.
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent); // naya intent save karo
 
-        // ✅ Cinema views
-        ivLocationArrow = findViewById(R.id.iv_location_arrow);
-        tvCinemaName = findViewById(R.id.tv_cinema_name);
+        String selId   = intent.getStringExtra("selected_cinema_id");
+        String selName = intent.getStringExtra("selected_cinema_name");
+
+        if (selId != null && !selId.isEmpty()) {
+            selectedCinemaId   = selId;
+            selectedCinemaName = selName != null ? selName : "";
+
+            // UI turant update karo — Firebase ka wait mat karo
+            if (tvCinemaName != null)
+                tvCinemaName.setText(selectedCinemaName);
+
+            // Purana data clear karo
+            hallShowTimes.clear();
+            halls.clear();
+            showtimes.clear();
+            if (adapter != null)
+                adapter.updateItems(new ArrayList<>(), new ArrayList<>(), new ArrayList<>());
+
+            // Naye cinema ka data load karo
+            loadDataFromFirebase();
+        }
+    }
+
+    private void init() {
+        main          = findViewById(R.id.main);
+        btnBack       = findViewById(R.id.btn_back);
+        rvDays        = findViewById(R.id.rv_days);
+        rvFormats     = findViewById(R.id.rv_formats);
+        rvShowTimes   = findViewById(R.id.rv_show_times);
+        ivMoviePoster = findViewById(R.id.iv_movie_poster);
+        tvMovieTitle  = findViewById(R.id.tv_movie_title);
+        tvDuration    = findViewById(R.id.tv_duration);
+        btnTrailer    = findViewById(R.id.btn_trailer);
+        progressBar   = findViewById(R.id.progressBar);
+
+        ivLocationArrow  = findViewById(R.id.iv_location_arrow);
+        tvCinemaName     = findViewById(R.id.tv_cinema_name);
         llCinemaLocation = findViewById(R.id.llCinemaLocation);
 
-        // Showtimes RecyclerView
         rvShowTimes.setLayoutManager(new GridLayoutManager(this, 3));
         adapter = new HallShowTimeAdapter(hallShowTimes, this);
         rvShowTimes.setAdapter(adapter);
 
-        // Date Adapter
         rvDays.setLayoutManager(
                 new LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false));
         dateAdapter = new DateAdapter(this);
         dateAdapter.setOnDateChangeListener(this::filterShowtimesByDateAndFormat);
         rvDays.setAdapter(dateAdapter);
 
-        // Format Adapter
         rvFormats.setLayoutManager(
                 new LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false));
         formatAdapter = new FormatAdapter(this, (format, position) ->
@@ -120,9 +149,8 @@ public class BookingActivity extends AppCompatActivity {
         rvFormats.setAdapter(formatAdapter);
     }
 
-    // ✅ Updated getIntentData with selected cinema
     private void getIntentData() {
-        Intent intent = getIntent();
+        Intent intent    = getIntent();
         movieId          = intent.getStringExtra("movie_id");
         movieTitle       = intent.getStringExtra("movie_title");
         moviePoster      = intent.getStringExtra("movie_poster");
@@ -134,17 +162,28 @@ public class BookingActivity extends AppCompatActivity {
         pgRating         = intent.getStringExtra("pg_rating");
         language         = intent.getStringExtra("language");
 
-        // ✅ Selected cinema (CinemaListActivity se wapas aaya)
         String selId   = intent.getStringExtra("selected_cinema_id");
         String selName = intent.getStringExtra("selected_cinema_name");
-        if (selId != null && !selId.isEmpty())   selectedCinemaId = selId;
+        if (selId   != null && !selId.isEmpty())   selectedCinemaId   = selId;
         if (selName != null && !selName.isEmpty()) selectedCinemaName = selName;
+
+        if (trailerUrl == null) trailerUrl = "";
+        if (pgRating   == null) pgRating   = "";
+        if (language   == null) language   = "";
     }
 
     private void setupMovieInfo() {
-        if (movieTitle != null)   tvMovieTitle.setText(movieTitle);
+        if (movieTitle != null) tvMovieTitle.setText(movieTitle);
         if (movieDuration != null && !movieDuration.isEmpty())
             tvDuration.setText(movieDuration + " min");
+
+        // Cinema name turant dikhao — Firebase ka wait nahi
+        if (tvCinemaName != null) {
+            if (selectedCinemaName != null && !selectedCinemaName.isEmpty())
+                tvCinemaName.setText(selectedCinemaName);
+            else
+                tvCinemaName.setText("Select Cinema");
+        }
 
         if (moviePoster != null && !moviePoster.isEmpty()) {
             int resourceId = getResources().getIdentifier(
@@ -159,14 +198,12 @@ public class BookingActivity extends AppCompatActivity {
         }
     }
 
-    // ✅ Updated loadDataFromFirebase — using selectedCinemaId instead of hardcoded "c1"
     private void loadDataFromFirebase() {
         progressBar.setVisibility(View.VISIBLE);
         rvShowTimes.setVisibility(View.GONE);
 
         DatabaseReference databaseRef = FirebaseDatabase.getInstance().getReference();
 
-        // ✅ Hardcoded "c1" ki jagah selectedCinemaId use karo
         databaseRef.child("cinemas").child(selectedCinemaId)
                 .addListenerForSingleValueEvent(new ValueEventListener() {
                     @Override
@@ -174,18 +211,22 @@ public class BookingActivity extends AppCompatActivity {
                         if (!cinemaSnapshot.exists()) {
                             Toast.makeText(BookingActivity.this,
                                     "Cinema not found", Toast.LENGTH_SHORT).show();
+                            progressBar.setVisibility(View.GONE);
                             return;
                         }
 
-                        cinemaName = cinemaSnapshot.child("name").getValue(String.class);
-                        selectedCinemaName = cinemaName;
-                        if (cinemaName == null) cinemaName = "";
+                        String fetchedName = cinemaSnapshot.child("name").getValue(String.class);
+                        if (fetchedName != null && !fetchedName.isEmpty()) {
+                            BookingActivity.this.cinemaName = fetchedName;
+                            // Sirf tab update karo jab selectedCinemaName khali ho
+                            if (selectedCinemaName == null || selectedCinemaName.isEmpty()) {
+                                if (tvCinemaName != null)
+                                    tvCinemaName.setText(fetchedName);
+                            }
+                        }
 
-                        // ✅ Update cinema name in UI
-                        if (tvCinemaName != null) tvCinemaName.setText(cinemaName);
-
-                        if (movieTitle != null && !cinemaName.isEmpty())
-                            adapter.setMovieAndCinema(movieTitle, cinemaName);
+                        if (movieTitle != null && !BookingActivity.this.cinemaName.isEmpty())
+                            adapter.setMovieAndCinema(movieTitle, BookingActivity.this.cinemaName);
 
                         List<String> hallShowtimeIds = new ArrayList<>();
                         for (DataSnapshot idSnap :
@@ -195,6 +236,7 @@ public class BookingActivity extends AppCompatActivity {
                         }
 
                         if (hallShowtimeIds.isEmpty()) {
+                            progressBar.setVisibility(View.GONE);
                             Toast.makeText(BookingActivity.this,
                                     "No showtimes available", Toast.LENGTH_SHORT).show();
                             return;
@@ -239,8 +281,8 @@ public class BookingActivity extends AppCompatActivity {
 
         List<String> hallIds = new ArrayList<>(), stIds = new ArrayList<>();
         for (HallShowTime h : hstList) {
-            if (!hallIds.contains(h.getHallId()))       hallIds.add(h.getHallId());
-            if (!stIds.contains(h.getShowtimeId()))     stIds.add(h.getShowtimeId());
+            if (!hallIds.contains(h.getHallId()))   hallIds.add(h.getHallId());
+            if (!stIds.contains(h.getShowtimeId())) stIds.add(h.getShowtimeId());
         }
         fetchHalls(hallIds, hstList, stIds);
     }
@@ -270,7 +312,10 @@ public class BookingActivity extends AppCompatActivity {
 
     private void fetchShowtimes(List<String> ids, List<HallShowTime> hstList,
                                 List<Hall> hallList) {
-        if (ids.isEmpty()) { updateAdapter(hstList, hallList, new ArrayList<>()); return; }
+        if (ids.isEmpty()) {
+            updateAdapter(hstList, hallList, new ArrayList<>());
+            return;
+        }
 
         DatabaseReference db = FirebaseDatabase.getInstance().getReference();
         List<Showtime> list = new ArrayList<>();
@@ -367,7 +412,6 @@ public class BookingActivity extends AppCompatActivity {
         runOnUiThread(() -> adapter.updateItems(filtHst, halls, filtSt));
     }
 
-    // ✅ Setup Click Listeners with cinema arrow click
     private void setupClickListeners() {
         btnBack.setOnClickListener(v -> {
             startActivity(new Intent(BookingActivity.this, FilmDetailsActivity.class));
@@ -379,26 +423,22 @@ public class BookingActivity extends AppCompatActivity {
             intent.putExtra("movie_id",       movieId);
             intent.putExtra("movie_title",    movieTitle);
             intent.putExtra("movie_duration", movieDuration != null ? Integer.parseInt(movieDuration) : 0);
+            intent.putExtra("trailer_url",    trailerUrl);
+            intent.putExtra("pg_rating",      pgRating);
+            intent.putExtra("language",       language);
             startActivity(intent);
         });
 
-        // ✅ Cinema arrow click
-        if (ivLocationArrow != null) {
+        if (ivLocationArrow != null)
             ivLocationArrow.setOnClickListener(v -> openCinemaList());
-        }
 
-        // ✅ Cinema location LinearLayout click
-        if (llCinemaLocation != null) {
+        if (llCinemaLocation != null)
             llCinemaLocation.setOnClickListener(v -> openCinemaList());
-        }
 
-        // ✅ Cinema name TextView click bhi (optional but good)
-        if (tvCinemaName != null) {
+        if (tvCinemaName != null)
             tvCinemaName.setOnClickListener(v -> openCinemaList());
-        }
     }
 
-    // ✅ Method to open CinemaListActivity
     private void openCinemaList() {
         Intent intent = new Intent(this, CinemaListActivity.class);
         intent.putExtra("movie_id",          movieId);

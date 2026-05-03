@@ -14,6 +14,8 @@ import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatActivity;
 
 import com.example.skynie.R;
+import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.database.DataSnapshot;
 import com.google.firebase.database.DatabaseError;
 import com.google.firebase.database.FirebaseDatabase;
@@ -304,17 +306,24 @@ public class TicketDetailsActivity extends AppCompatActivity {
         } catch (Exception e) { e.printStackTrace(); }
     }
 
-    // ─────────────────────────────────────────────────────────────
-    // ✅ EMAIL FUNCTION WITH DATE FIX (exactly as you said)
-    // ─────────────────────────────────────────────────────────────
-    // Helper method - class ke kisi bhi method ke bahar (class level) rakho
+    // Helper method
     private String safe(String s) {
         return (s != null && !s.isEmpty()) ? s : "—";
     }
 
-    // Then sendTicketByEmail() mein directly use karo
+    // ─────────────────────────────────────────────────────────────
+    // ✅ UPDATED EMAIL FUNCTION: Gets recipient from Firebase Auth
+    // ─────────────────────────────────────────────────────────────
     private void sendTicketByEmail() {
-        // Date formatting
+        // ── Step 1: User ka email Firebase Auth se lo ─────────────
+        FirebaseUser currentUser = FirebaseAuth.getInstance().getCurrentUser();
+
+        String recipientEmail = "";
+        if (currentUser != null && currentUser.getEmail() != null) {
+            recipientEmail = currentUser.getEmail();
+        }
+
+        // ── Step 2: Date format ───────────────────────────────────
         String formattedDate = "";
         if (currentDate != null && !currentDate.isEmpty()) {
             try {
@@ -329,24 +338,37 @@ public class TicketDetailsActivity extends AppCompatActivity {
             formattedDate = new SimpleDateFormat("dd MMM yyyy", Locale.getDefault()).format(new Date());
         }
 
-        // Email body using safe() method
+        // ── Step 3: Email body ────────────────────────────────────
         String body = "Hi!\n\n"
                 + "Your booking is confirmed:\n\n"
                 + "Movie:    " + safe(currentMovieTitle) + "\n"
-                + "Format:   " + safe(currentScreenType) + (currentAudioFormat != null && !currentAudioFormat.isEmpty() ? " - " + currentAudioFormat : "") + "\n"
+                + "Format:   " + safe(currentScreenType)
+                + (currentAudioFormat != null && !currentAudioFormat.isEmpty()
+                ? " - " + currentAudioFormat : "") + "\n"
                 + "Theater:  " + safe(currentCinemaName) + "\n"
                 + "Hall:     " + safe(currentHallNumber) + "\n"
                 + "Date:     " + formattedDate + "\n"
                 + "Time:     " + safe(currentTime) + "\n"
-                + "Seats:    " + safe(currentSeatsLabel) + " (" + currentSeatCount + " ticket" + (currentSeatCount != 1 ? "s" : "") + ")\n"
-                + "Total:    " + String.format(Locale.getDefault(), "%.2f USD", currentTotalPrice) + "\n\n"
-                + "Booking Ref: " + safe(currentBookingRef != null ? currentBookingRef : currentBookingId) + "\n\n"
+                + "Seats:    " + safe(currentSeatsLabel)
+                + " (" + currentSeatCount + " ticket"
+                + (currentSeatCount != 1 ? "s" : "") + ")\n"
+                + "Total:    "
+                + String.format(Locale.getDefault(), "%.2f USD", currentTotalPrice) + "\n\n"
+                + "Booking Ref: "
+                + safe(currentBookingRef != null ? currentBookingRef : currentBookingId) + "\n\n"
                 + "Enjoy your movie!\n- Skynie";
 
+        // ── Step 4: Intent with recipient ────────────────────────
         Intent emailIntent = new Intent(Intent.ACTION_SEND);
         emailIntent.setType("message/rfc822");
-        emailIntent.putExtra(Intent.EXTRA_SUBJECT, "Your Ticket Confirmation - " + safe(currentMovieTitle));
+        emailIntent.putExtra(Intent.EXTRA_SUBJECT,
+                "Your Ticket Confirmation - " + safe(currentMovieTitle));
         emailIntent.putExtra(Intent.EXTRA_TEXT, body);
+
+        // ✅ Recipient add karo — TO field mein user ka email
+        if (!recipientEmail.isEmpty()) {
+            emailIntent.putExtra(Intent.EXTRA_EMAIL, new String[]{recipientEmail});
+        }
 
         try {
             startActivity(Intent.createChooser(emailIntent, "Send email using..."));

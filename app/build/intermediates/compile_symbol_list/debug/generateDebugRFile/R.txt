@@ -195,6 +195,7 @@ int id iv_cast_photo 0x0
 int id iv_location_arrow 0x0
 int id iv_logo 0x0
 int id iv_movie_poster 0x0
+int id llCinemaLocation 0x0
 int id llComingSoonCards 0x0
 int id llEmptyState 0x0
 int id llFilterChips 0x0
@@ -291,6 +292,7 @@ int id tv_app_name 0x0
 int id tv_cast_character 0x0
 int id tv_cast_name 0x0
 int id tv_cinema 0x0
+int id tv_cinema_name 0x0
 int id tv_date 0x0
 int id tv_day_name 0x0
 int id tv_day_number 0x0
@@ -316,6 +318,7 @@ int layout activity_all_movies 0x0
 int layout activity_auth 0x0
 int layout activity_booking 0x0
 int layout activity_cinema_detail 0x0
+int layout activity_cinema_list 0x0
 int layout activity_film_details 0x0
 int layout activity_forgot_password 0x0
 int layout activity_login 0x0
