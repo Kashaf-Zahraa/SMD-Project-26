@@ -59,9 +59,12 @@ drawable button_red_outline
 drawable button_trailer_bg
 drawable button_transparent_bg
 drawable card_rounded_bg
+drawable chat_bubble_ai
+drawable chat_bubble_user
 drawable chip_inactive_bg
 drawable circle_button_bg
 drawable circle_button_dark_bg
+drawable circle_button_red_bg
 drawable circle_play_button
 drawable circle_play_overlay
 drawable circle_red_bg
@@ -77,12 +80,14 @@ drawable gladiator_poster
 drawable gradient_banner_overlay
 drawable gradient_card_overlay
 drawable ic_add
+drawable ic_ai
 drawable ic_arrow_right
 drawable ic_back
 drawable ic_calendar
 drawable ic_chevron_right
 drawable ic_clock
 drawable ic_date
+drawable ic_delete
 drawable ic_empty_tickets
 drawable ic_facebook
 drawable ic_filter
@@ -107,6 +112,7 @@ drawable ic_play
 drawable ic_privacy
 drawable ic_profile
 drawable ic_search
+drawable ic_send
 drawable ic_setting
 drawable ic_star
 drawable ic_ticket
@@ -124,6 +130,7 @@ drawable pill_white_bg
 drawable placeholder_qr
 drawable screen_shape
 drawable search_bar_bg
+drawable search_bg
 drawable snowwhite_poster
 font poppins_bold
 font poppins_regular
@@ -136,6 +143,7 @@ id bottomNavigationView
 id bottomPanel
 id btnAddWishlist
 id btnBack
+id btnClearChat
 id btnFilter
 id btnInfo
 id btnMenu
@@ -143,6 +151,7 @@ id btnPay
 id btnPayContainer
 id btnPlayYouTube
 id btnSearch
+id btnSend
 id btnSendTicket
 id btnTrailer
 id btn_back
@@ -179,6 +188,7 @@ id drawerTickets
 id emailInput
 id etMovieSearch
 id etSearch
+id etUserMessage
 id facebookButton
 id forgotPasswordLink
 id fragment_container
@@ -197,17 +207,20 @@ id iv_cast_photo
 id iv_location_arrow
 id iv_logo
 id iv_movie_poster
+id llAiMessage
 id llCinemaLocation
 id llComingSoonCards
 id llEmptyState
 id llFilterChips
 id llGenreChips
+id llInputArea
 id llNoResults
 id llNowShowingCards
 id llOurPickBottom
 id llRightBlock
 id llSmaksContainer
 id llTicketsContainer
+id llUserMessage
 id ll_bottom_content
 id loadingOverlay
 id loginButton
@@ -215,6 +228,7 @@ id main
 id movie_bg
 id navDrawer
 id nav_account
+id nav_ai
 id nav_home
 id nav_search
 id nav_tickets
@@ -225,6 +239,7 @@ id otpField3
 id otpField4
 id passwordInput
 id progressBar
+id progressLoading
 id rowHelpCenter
 id rowLanguage
 id rowLogOut
@@ -232,6 +247,7 @@ id rowPersonalInfo
 id rowPrivacyPolicy
 id rowSetting
 id rvAllMovies
+id rvChatMessages
 id rvCinemas
 id rvMovieResults
 id rvTickets
@@ -250,6 +266,7 @@ id switchPromo
 id switchPush
 id thumbnailContainer
 id topBar
+id tvAiMessage
 id tvAllGenres
 id tvAmount
 id tvAudioFormat
@@ -287,6 +304,7 @@ id tvTheater
 id tvTicketCount
 id tvTime
 id tvTotal
+id tvUserMessage
 id tv_actor_name
 id tv_actors
 id tv_actors_list
@@ -336,11 +354,13 @@ layout activity_trailer
 layout activity_verify_otp
 layout dialog_actors
 layout fragment_account
+layout fragment_ai_chat
 layout fragment_home
 layout fragment_my_tickets
 layout fragment_search
 layout item_actor
 layout item_cast_member
+layout item_chat_message
 layout item_cinema_row
 layout item_coming_soon_card
 layout item_day_selector

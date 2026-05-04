@@ -16,6 +16,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Skynie">
         <activity
+            android:name=".fragments.AIChatFragment"
+            android:exported="false" />
+        <activity
             android:name=".CinemaListActivity"
             android:exported="false" />
         <activity
@@ -24,10 +27,13 @@
         <activity
             android:name=".views.MovieSearchActivity"
             android:exported="false" />
-        <activity android:name=".views.CinemaListActivity" android:exported="false" />
+        <activity
+            android:name=".views.CinemaListActivity"
+            android:exported="false" />
         <activity
             android:name=".views.MainActivity"
-            android:exported="false" />
+            android:exported="false"
+            android:windowSoftInputMode="adjustPan" />
         <activity
             android:name=".views.TrailerActivity"
             android:exported="false"

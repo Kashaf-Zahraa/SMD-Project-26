@@ -8,6 +8,10 @@
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\ic_location.xml"
     },
     {
+        "merged": "com.example.skynie.app-debug-55:/layout_fragment_ai_chat.xml.flat",
+        "source": "com.example.skynie.app-main-57:/layout/fragment_ai_chat.xml"
+    },
+    {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\layout_activity_cinema_detail.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\layout\\activity_cinema_detail.xml"
     },
@@ -30,6 +34,10 @@
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_badge_blue_bg.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\badge_blue_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\layout_fragment_ai_chat.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\layout\\fragment_ai_chat.xml"
     },
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_otp_field_background.xml.flat",
@@ -86,6 +94,10 @@
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_button_trailer_bg.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\button_trailer_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\ic_delete.xml"
     },
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_circle_button_bg.xml.flat",
@@ -200,6 +212,14 @@
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\button_buy_ticket.xml"
     },
     {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_search_bg.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\search_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_circle_button_red_bg.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\circle_button_red_bg.xml"
+    },
+    {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\layout_fragment_my_tickets.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\layout\\fragment_my_tickets.xml"
     },
@@ -238,6 +258,10 @@
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\layout_item_chat_message.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\layout\\item_chat_message.xml"
     },
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\menu_bottom_nav_menu.xml.flat",
@@ -336,6 +360,10 @@
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\layout\\fragment_account.xml"
     },
     {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\layout_activity_aichat_fragment.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\layout\\activity_aichat_fragment.xml"
+    },
+    {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_ic_heart_filled.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\ic_heart_filled.xml"
     },
@@ -350,6 +378,10 @@
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_genre_chip_bg.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\genre_chip_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_ic_ai.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\ic_ai.xml"
     },
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_ic_chevron_right.xml.flat",
@@ -394,6 +426,10 @@
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_ic_info.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\ic_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_chat_bubble_user.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\chat_bubble_user.xml"
     },
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\mipmap-mdpi_ic_launcher_foreground.webp.flat",
@@ -536,16 +572,20 @@
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\joker_poster.jpg"
     },
     {
-        "merged": "com.example.skynie.app-debug-55:/layout_activity_auth.xml.flat",
-        "source": "com.example.skynie.app-main-57:/layout/activity_auth.xml"
-    },
-    {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_circle_transparent_bg.xml.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\circle_transparent_bg.xml"
     },
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
         "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_ic_send.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\ic_send.xml"
+    },
+    {
+        "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\drawable_chat_bubble_ai.xml.flat",
+        "source": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-main-57:\\drawable\\chat_bubble_ai.xml"
     },
     {
         "merged": "C:\\Users\\5A_Traders\\.gradle\\daemon\\9.1.0\\com.example.skynie.app-debug-55:\\layout_item_screen_details.xml.flat",

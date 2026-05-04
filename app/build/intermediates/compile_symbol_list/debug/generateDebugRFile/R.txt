@@ -57,9 +57,12 @@ int drawable button_red_outline 0x0
 int drawable button_trailer_bg 0x0
 int drawable button_transparent_bg 0x0
 int drawable card_rounded_bg 0x0
+int drawable chat_bubble_ai 0x0
+int drawable chat_bubble_user 0x0
 int drawable chip_inactive_bg 0x0
 int drawable circle_button_bg 0x0
 int drawable circle_button_dark_bg 0x0
+int drawable circle_button_red_bg 0x0
 int drawable circle_play_button 0x0
 int drawable circle_play_overlay 0x0
 int drawable circle_red_bg 0x0
@@ -75,12 +78,14 @@ int drawable gladiator_poster 0x0
 int drawable gradient_banner_overlay 0x0
 int drawable gradient_card_overlay 0x0
 int drawable ic_add 0x0
+int drawable ic_ai 0x0
 int drawable ic_arrow_right 0x0
 int drawable ic_back 0x0
 int drawable ic_calendar 0x0
 int drawable ic_chevron_right 0x0
 int drawable ic_clock 0x0
 int drawable ic_date 0x0
+int drawable ic_delete 0x0
 int drawable ic_empty_tickets 0x0
 int drawable ic_facebook 0x0
 int drawable ic_filter 0x0
@@ -105,6 +110,7 @@ int drawable ic_play 0x0
 int drawable ic_privacy 0x0
 int drawable ic_profile 0x0
 int drawable ic_search 0x0
+int drawable ic_send 0x0
 int drawable ic_setting 0x0
 int drawable ic_star 0x0
 int drawable ic_ticket 0x0
@@ -122,6 +128,7 @@ int drawable pill_white_bg 0x0
 int drawable placeholder_qr 0x0
 int drawable screen_shape 0x0
 int drawable search_bar_bg 0x0
+int drawable search_bg 0x0
 int drawable snowwhite_poster 0x0
 int font poppins_bold 0x0
 int font poppins_regular 0x0
@@ -134,6 +141,7 @@ int id bottomNavigationView 0x0
 int id bottomPanel 0x0
 int id btnAddWishlist 0x0
 int id btnBack 0x0
+int id btnClearChat 0x0
 int id btnFilter 0x0
 int id btnInfo 0x0
 int id btnMenu 0x0
@@ -141,6 +149,7 @@ int id btnPay 0x0
 int id btnPayContainer 0x0
 int id btnPlayYouTube 0x0
 int id btnSearch 0x0
+int id btnSend 0x0
 int id btnSendTicket 0x0
 int id btnTrailer 0x0
 int id btn_back 0x0
@@ -177,6 +186,7 @@ int id drawerTickets 0x0
 int id emailInput 0x0
 int id etMovieSearch 0x0
 int id etSearch 0x0
+int id etUserMessage 0x0
 int id facebookButton 0x0
 int id forgotPasswordLink 0x0
 int id fragment_container 0x0
@@ -195,17 +205,20 @@ int id iv_cast_photo 0x0
 int id iv_location_arrow 0x0
 int id iv_logo 0x0
 int id iv_movie_poster 0x0
+int id llAiMessage 0x0
 int id llCinemaLocation 0x0
 int id llComingSoonCards 0x0
 int id llEmptyState 0x0
 int id llFilterChips 0x0
 int id llGenreChips 0x0
+int id llInputArea 0x0
 int id llNoResults 0x0
 int id llNowShowingCards 0x0
 int id llOurPickBottom 0x0
 int id llRightBlock 0x0
 int id llSmaksContainer 0x0
 int id llTicketsContainer 0x0
+int id llUserMessage 0x0
 int id ll_bottom_content 0x0
 int id loadingOverlay 0x0
 int id loginButton 0x0
@@ -213,6 +226,7 @@ int id main 0x0
 int id movie_bg 0x0
 int id navDrawer 0x0
 int id nav_account 0x0
+int id nav_ai 0x0
 int id nav_home 0x0
 int id nav_search 0x0
 int id nav_tickets 0x0
@@ -223,6 +237,7 @@ int id otpField3 0x0
 int id otpField4 0x0
 int id passwordInput 0x0
 int id progressBar 0x0
+int id progressLoading 0x0
 int id rowHelpCenter 0x0
 int id rowLanguage 0x0
 int id rowLogOut 0x0
@@ -230,6 +245,7 @@ int id rowPersonalInfo 0x0
 int id rowPrivacyPolicy 0x0
 int id rowSetting 0x0
 int id rvAllMovies 0x0
+int id rvChatMessages 0x0
 int id rvCinemas 0x0
 int id rvMovieResults 0x0
 int id rvTickets 0x0
@@ -248,6 +264,7 @@ int id switchPromo 0x0
 int id switchPush 0x0
 int id thumbnailContainer 0x0
 int id topBar 0x0
+int id tvAiMessage 0x0
 int id tvAllGenres 0x0
 int id tvAmount 0x0
 int id tvAudioFormat 0x0
@@ -285,6 +302,7 @@ int id tvTheater 0x0
 int id tvTicketCount 0x0
 int id tvTime 0x0
 int id tvTotal 0x0
+int id tvUserMessage 0x0
 int id tv_actor_name 0x0
 int id tv_actors 0x0
 int id tv_actors_list 0x0
@@ -334,11 +352,13 @@ int layout activity_trailer 0x0
 int layout activity_verify_otp 0x0
 int layout dialog_actors 0x0
 int layout fragment_account 0x0
+int layout fragment_ai_chat 0x0
 int layout fragment_home 0x0
 int layout fragment_my_tickets 0x0
 int layout fragment_search 0x0
 int layout item_actor 0x0
 int layout item_cast_member 0x0
+int layout item_chat_message 0x0
 int layout item_cinema_row 0x0
 int layout item_coming_soon_card 0x0
 int layout item_day_selector 0x0

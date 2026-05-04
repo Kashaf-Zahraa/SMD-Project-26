@@ -26,6 +26,7 @@ import androidx.viewpager2.widget.ViewPager2;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.skynie.R;
+import com.example.skynie.fragments.AIChatFragment;
 import com.example.skynie.fragments.AccountFragment;
 import com.example.skynie.fragments.MyTicketsFragment;
 import com.example.skynie.fragments.SearchFragment;
@@ -130,6 +131,9 @@ public class MainActivity extends AppCompatActivity {
                 return true;
             } else if (id == R.id.nav_tickets) {
                 loadFragment(new MyTicketsFragment());
+                return true;
+            } else if (id == R.id.nav_ai) {
+                loadFragment(new AIChatFragment());  // NEW!
                 return true;
             } else if (id == R.id.nav_account) {
                 loadFragment(new AccountFragment());

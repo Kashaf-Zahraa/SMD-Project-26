@@ -47,7 +47,7 @@
 27-->[com.android.installreferrer:installreferrer:1.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d1b41cd764fc621fe206ba61e84d08bf\workspace\transformed\installreferrer-1.0\AndroidManifest.xml:9:22-107
 28
 29    <application
-29-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:8:5-103:19
+29-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:8:5-109:19
 30        android:allowBackup="true"
 30-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:9:9-35
 31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
@@ -73,499 +73,507 @@
 42-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:17:9-44
 43        <activity
 43-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:18:9-20:40
-44            android:name="com.example.skynie.CinemaListActivity"
-44-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:19:13-47
+44            android:name="com.example.skynie.fragments.AIChatFragment"
+44-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:19:13-53
 45            android:exported="false" />
 45-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:20:13-37
 46        <activity
 46-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:21:9-23:40
-47            android:name="com.example.skynie.views.CinemaDetailActivity"
-47-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:22:13-55
+47            android:name="com.example.skynie.CinemaListActivity"
+47-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:22:13-47
 48            android:exported="false" />
 48-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:23:13-37
 49        <activity
 49-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:24:9-26:40
-50            android:name="com.example.skynie.views.MovieSearchActivity"
-50-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:25:13-54
+50            android:name="com.example.skynie.views.CinemaDetailActivity"
+50-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:25:13-55
 51            android:exported="false" />
 51-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:26:13-37
 52        <activity
-52-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:27:9-87
-53            android:name="com.example.skynie.views.CinemaListActivity"
-53-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:27:19-59
+52-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:27:9-29:40
+53            android:name="com.example.skynie.views.MovieSearchActivity"
+53-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:28:13-54
 54            android:exported="false" />
-54-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:27:60-84
+54-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:29:13-37
 55        <activity
-55-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:28:9-30:40
-56            android:name="com.example.skynie.views.MainActivity"
-56-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:29:13-47
+55-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:30:9-32:40
+56            android:name="com.example.skynie.views.CinemaListActivity"
+56-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:31:13-53
 57            android:exported="false" />
-57-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:30:13-37
+57-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:32:13-37
 58        <activity
-58-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:31:9-34:50
-59            android:name="com.example.skynie.views.TrailerActivity"
-59-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:32:13-50
+58-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:33:9-36:55
+59            android:name="com.example.skynie.views.MainActivity"
+59-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:34:13-47
 60            android:exported="false"
-60-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:33:13-37
-61            android:hardwareAccelerated="true" />
-61-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:34:13-47
-62        <activity android:name="com.example.skynie.views.AllMoviesActivity" />
-62-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:35:9-61
-62-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:35:19-58
-63        <activity
-63-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:36:9-38:40
-64            android:name="com.example.skynie.views.TicketDetailsActivity"
-64-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:37:13-56
-65            android:exported="false" />
-65-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:38:13-37
-66        <activity
-66-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:39:9-41:40
-67            android:name="com.example.skynie.views.OrderDetailsActivity"
-67-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:40:13-55
-68            android:exported="false" />
-68-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:41:13-37
-69        <activity
-69-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:42:9-44:40
-70            android:name="com.example.skynie.views.SeatsActivity"
-70-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:43:13-48
-71            android:exported="false" />
-71-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:44:13-37
-72        <activity
-72-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:45:9-47:40
-73            android:name="com.example.skynie.views.BookingActivity"
-73-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:46:13-50
-74            android:exported="false" />
-74-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:47:13-37
-75        <activity
-75-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:48:9-50:40
-76            android:name="com.example.skynie.views.FilmDetailsActivity"
-76-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:49:13-54
-77            android:exported="false" />
-77-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:50:13-37
-78        <activity
-78-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:51:9-53:40
-79            android:name="com.example.skynie.views.VerifyOTP_Activity"
-79-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:52:13-53
-80            android:exported="false" />
-80-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:53:13-37
-81        <activity
-81-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:54:9-56:40
-82            android:name="com.example.skynie.views.ForgotPasswordActivity"
-82-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:55:13-57
-83            android:exported="false" />
-83-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:56:13-37
-84        <activity
-84-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:57:9-59:40
-85            android:name="com.example.skynie.views.SignupActivity"
-85-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:58:13-49
-86            android:exported="false" />
-86-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:59:13-37
-87        <activity
-87-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:60:9-62:40
-88            android:name="com.example.skynie.views.LoginActivity"
-88-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:61:13-48
-89            android:exported="false" />
-89-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:62:13-37
-90        <activity
-90-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:63:9-65:40
-91            android:name="com.example.skynie.views.AuthActivity"
-91-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:64:13-47
-92            android:exported="false" />
-92-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:65:13-37
-93        <activity
-93-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:66:9-68:40
-94            android:name="com.example.skynie.views.OnboardingActivity"
-94-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:67:13-53
-95            android:exported="false" />
-95-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:68:13-37
-96        <activity
-96-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:69:9-77:20
-97            android:name="com.example.skynie.views.SplashActivity"
-97-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:70:13-49
-98            android:exported="true" >
-98-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:71:13-36
-99            <intent-filter>
-99-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:72:13-76:29
-100                <action android:name="android.intent.action.MAIN" />
-100-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:73:17-69
-100-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:73:25-66
-101
-102                <category android:name="android.intent.category.LAUNCHER" />
-102-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:75:17-77
-102-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:75:27-74
-103            </intent-filter>
-104        </activity> <!-- Facebook App ID -->
-105        <meta-data
-105-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:78:9-80:55
-106            android:name="com.facebook.sdk.ApplicationId"
-106-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:79:13-58
-107            android:value="@string/facebook_app_id" /> <!-- Facebook Client Token -->
-107-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:80:13-52
-108        <meta-data
-108-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:81:9-83:64
-109            android:name="com.facebook.sdk.ClientToken"
-109-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:82:13-56
-110            android:value="2d2634232a19691f7c1014e851e5b1f0" /> <!-- Facebook Login Activity -->
-110-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:83:13-61
-111        <activity
-111-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:84:9-87:48
-112            android:name="com.facebook.FacebookActivity"
-112-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:85:13-57
-113            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
-113-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:86:13-96
-114            android:label="@string/app_name"
-114-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:87:13-45
-115            android:theme="@style/com_facebook_activity_theme" />
-115-->[com.facebook.android:facebook-common:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\c9b207c931e392aab5d0502f9994b911\workspace\transformed\facebook-common-16.3.0\AndroidManifest.xml:25:13-63
-116        <activity
-116-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:88:9-99:20
-117            android:name="com.facebook.CustomTabActivity"
-117-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:89:13-58
-118            android:exported="true" >
-118-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:90:13-36
-119            <intent-filter>
-119-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:91:13-98:29
-120                <action android:name="android.intent.action.VIEW" />
-120-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:92:17-69
-120-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:92:25-66
-121
-122                <category android:name="android.intent.category.DEFAULT" />
-122-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:94:17-76
-122-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:94:27-73
-123                <category android:name="android.intent.category.BROWSABLE" />
-123-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:95:17-78
-123-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:95:27-75
-124
-125                <data android:scheme="@string/fb_login_protocol_scheme" />
-125-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:97:17-75
-125-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:97:23-72
-126            </intent-filter>
-127            <intent-filter>
-127-->[com.facebook.android:facebook-common:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\c9b207c931e392aab5d0502f9994b911\workspace\transformed\facebook-common-16.3.0\AndroidManifest.xml:31:13-40:29
-128                <action android:name="android.intent.action.VIEW" />
-128-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:92:17-69
-128-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:92:25-66
-129
-130                <category android:name="android.intent.category.DEFAULT" />
-130-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:94:17-76
-130-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:94:27-73
-131                <category android:name="android.intent.category.BROWSABLE" />
-131-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:95:17-78
-131-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:95:27-75
-132
-133                <data
-133-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:97:17-75
-134                    android:host="cct.com.example.skynie"
-135                    android:scheme="fbconnect" />
-135-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:97:23-72
-136            </intent-filter>
-137        </activity> <!-- Google Services -->
-138        <meta-data
-138-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:100:9-102:69
-139            android:name="com.google.android.gms.version"
-139-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:101:13-58
-140            android:value="@integer/google_play_services_version" />
-140-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:102:13-66
-141
-142        <activity android:name="com.facebook.CustomTabMainActivity" />
-142-->[com.facebook.android:facebook-common:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\c9b207c931e392aab5d0502f9994b911\workspace\transformed\facebook-common-16.3.0\AndroidManifest.xml:26:9-71
-142-->[com.facebook.android:facebook-common:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\c9b207c931e392aab5d0502f9994b911\workspace\transformed\facebook-common-16.3.0\AndroidManifest.xml:26:19-68
-143        <activity
-143-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:29:9-46:20
-144            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
-144-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:30:13-80
-145            android:excludeFromRecents="true"
-145-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:31:13-46
-146            android:exported="true"
-146-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:32:13-36
-147            android:launchMode="singleTask"
-147-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:33:13-44
-148            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
-148-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:34:13-72
-149            <intent-filter>
-149-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:35:13-45:29
-150                <action android:name="android.intent.action.VIEW" />
-150-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:92:17-69
-150-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:92:25-66
-151
-152                <category android:name="android.intent.category.DEFAULT" />
-152-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:94:17-76
-152-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:94:27-73
-153                <category android:name="android.intent.category.BROWSABLE" />
-153-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:95:17-78
-153-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:95:27-75
-154
-155                <data
-155-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:97:17-75
-156                    android:host="firebase.auth"
-157                    android:path="/"
-158                    android:scheme="genericidp" />
-158-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:97:23-72
-159            </intent-filter>
-160        </activity>
-161        <activity
-161-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:47:9-64:20
-162            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
-162-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:48:13-79
-163            android:excludeFromRecents="true"
-163-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:49:13-46
-164            android:exported="true"
-164-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:50:13-36
-165            android:launchMode="singleTask"
-165-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:51:13-44
-166            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
-166-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:52:13-72
-167            <intent-filter>
-167-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:53:13-63:29
-168                <action android:name="android.intent.action.VIEW" />
-168-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:92:17-69
-168-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:92:25-66
-169
-170                <category android:name="android.intent.category.DEFAULT" />
-170-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:94:17-76
-170-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:94:27-73
-171                <category android:name="android.intent.category.BROWSABLE" />
-171-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:95:17-78
-171-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:95:27-75
-172
-173                <data
-173-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:97:17-75
-174                    android:host="firebase.auth"
-175                    android:path="/"
-176                    android:scheme="recaptcha" />
-176-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:97:23-72
-177            </intent-filter>
-178        </activity>
-179
-180        <service
-180-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:66:9-72:19
-181            android:name="com.google.firebase.components.ComponentDiscoveryService"
-181-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:67:13-84
-182            android:directBootAware="true"
-182-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:32:13-43
-183            android:exported="false" >
-183-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:68:13-37
-184            <meta-data
-184-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:69:13-71:85
-185                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
-185-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:70:17-109
-186                android:value="com.google.firebase.components.ComponentRegistrar" />
-186-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:71:17-82
-187            <meta-data
-187-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:29:13-31:85
-188                android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar"
-188-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:30:17-120
-189                android:value="com.google.firebase.components.ComponentRegistrar" />
-189-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:31:17-82
-190            <meta-data
-190-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:32:13-34:85
-191                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
-191-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:33:17-109
-192                android:value="com.google.firebase.components.ComponentRegistrar" />
-192-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:34:17-82
-193            <meta-data
-193-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:35:13-37:85
-194                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
-194-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:36:17-109
-195                android:value="com.google.firebase.components.ComponentRegistrar" />
-195-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:37:17-82
-196        </service>
-197        <service
-197-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
-198            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
-198-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
-199            android:enabled="true"
-199-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
-200            android:exported="false" >
-200-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
-201            <meta-data
-201-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
-202                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
-202-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
-203                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
-203-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
-204        </service>
-205
-206        <activity
-206-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
-207            android:name="androidx.credentials.playservices.HiddenActivity"
-207-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
-208            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
-208-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
-209            android:enabled="true"
-209-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
-210            android:exported="false"
-210-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
-211            android:fitsSystemWindows="true"
-211-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
-212            android:theme="@style/Theme.Hidden" >
-212-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
-213        </activity>
-214        <activity
-214-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
-215            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
-215-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
-216            android:excludeFromRecents="true"
-216-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
-217            android:exported="false"
-217-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
-218            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
-218-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
-219        <!--
-220            Service handling Google Sign-In user revocation. For apps that do not integrate with
-221            Google Sign-In, this service will never be started.
-222        -->
-223        <service
-223-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
-224            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
-224-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
-225            android:exported="true"
-225-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
-226            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
-226-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
-227            android:visibleToInstantApps="true" />
-227-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
-228
-229        <provider
-229-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:23:9-28:39
-230            android:name="com.google.firebase.provider.FirebaseInitProvider"
-230-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:24:13-77
-231            android:authorities="com.example.skynie.firebaseinitprovider"
-231-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:25:13-72
-232            android:directBootAware="true"
-232-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:26:13-43
-233            android:exported="false"
-233-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:27:13-37
-234            android:initOrder="100" />
-234-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:28:13-36
-235
-236        <activity
-236-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\28135bd804107dbe624425dbe7a2379e\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
-237            android:name="com.google.android.gms.common.api.GoogleApiActivity"
-237-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\28135bd804107dbe624425dbe7a2379e\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
-238            android:exported="false"
-238-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\28135bd804107dbe624425dbe7a2379e\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
-239            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
-239-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\28135bd804107dbe624425dbe7a2379e\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
-240
-241        <provider
-241-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
-242            android:name="androidx.startup.InitializationProvider"
-242-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
-243            android:authorities="com.example.skynie.androidx-startup"
-243-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
-244            android:exported="false" >
-244-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
-245            <meta-data
-245-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
-246                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-246-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
-247                android:value="androidx.startup" />
-247-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
-248            <meta-data
-248-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\e5fb0cc64bc596143b7062095625e811\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
-249                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-249-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\e5fb0cc64bc596143b7062095625e811\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
-250                android:value="androidx.startup" />
-250-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\e5fb0cc64bc596143b7062095625e811\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
-251            <meta-data
-251-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
-252                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-252-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
-253                android:value="androidx.startup" />
-253-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
-254        </provider>
-255        <!--
-256         The initialization ContentProvider will call FacebookSdk.sdkInitialize automatically
-257         with the application context. This config is merged in with the host app's manifest,
-258         but there can only be one provider with the same authority activated at any given
-259         point; so if the end user has two or more different apps that use Facebook SDK, only the
-260         first one will be able to use the provider. To work around this problem, we use the
-261         following placeholder in the authority to identify each host application as if it was
-262         a completely different provider.
-263        -->
-264        <provider
-264-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:29:9-32:40
-265            android:name="com.facebook.internal.FacebookInitProvider"
-265-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:30:13-70
-266            android:authorities="com.example.skynie.FacebookInitProvider"
-266-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:31:13-72
-267            android:exported="false" />
-267-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:32:13-37
-268
-269        <receiver
-269-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:34:9-40:20
-270            android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
-270-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:35:13-86
-271            android:exported="false" >
-271-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:36:13-37
-272            <intent-filter>
-272-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:37:13-39:29
-273                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED" />
-273-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:38:17-95
-273-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:38:25-92
-274            </intent-filter>
-275        </receiver>
-276        <receiver
-276-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:41:9-47:20
-277            android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver"
-277-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:42:13-118
-278            android:exported="false" >
-278-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:43:13-37
-279            <intent-filter>
-279-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:44:13-46:29
-280                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED" />
-280-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:45:17-103
-280-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:45:25-100
-281            </intent-filter>
-282        </receiver>
-283        <receiver
-283-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
-284            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-284-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
-285            android:directBootAware="false"
-285-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
-286            android:enabled="true"
-286-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
-287            android:exported="true"
-287-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
-288            android:permission="android.permission.DUMP" >
-288-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
-289            <intent-filter>
-289-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
-290                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-290-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
-290-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
-291            </intent-filter>
-292            <intent-filter>
-292-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
-293                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-293-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
-293-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
-294            </intent-filter>
-295            <intent-filter>
-295-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
-296                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-296-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
-296-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
-297            </intent-filter>
-298            <intent-filter>
-298-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
-299                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-299-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
-299-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
-300            </intent-filter>
-301        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
-302        <activity
-302-->[com.google.android.play:core-common:2.0.3] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\b69f40f22094e1b25987d90f47644224\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:14:9-18:65
-303            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
-303-->[com.google.android.play:core-common:2.0.3] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\b69f40f22094e1b25987d90f47644224\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:15:13-93
-304            android:exported="false"
-304-->[com.google.android.play:core-common:2.0.3] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\b69f40f22094e1b25987d90f47644224\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:16:13-37
-305            android:stateNotNeeded="true"
-305-->[com.google.android.play:core-common:2.0.3] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\b69f40f22094e1b25987d90f47644224\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:17:13-42
-306            android:theme="@style/Theme.PlayCore.Transparent" />
-306-->[com.google.android.play:core-common:2.0.3] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\b69f40f22094e1b25987d90f47644224\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:18:13-62
-307    </application>
-308
-309</manifest>
+60-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:35:13-37
+61            android:windowSoftInputMode="adjustPan" />
+61-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:36:13-52
+62        <activity
+62-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:37:9-40:50
+63            android:name="com.example.skynie.views.TrailerActivity"
+63-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:38:13-50
+64            android:exported="false"
+64-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:39:13-37
+65            android:hardwareAccelerated="true" />
+65-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:40:13-47
+66        <activity android:name="com.example.skynie.views.AllMoviesActivity" />
+66-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:41:9-61
+66-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:41:19-58
+67        <activity
+67-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:42:9-44:40
+68            android:name="com.example.skynie.views.TicketDetailsActivity"
+68-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:43:13-56
+69            android:exported="false" />
+69-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:44:13-37
+70        <activity
+70-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:45:9-47:40
+71            android:name="com.example.skynie.views.OrderDetailsActivity"
+71-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:46:13-55
+72            android:exported="false" />
+72-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:47:13-37
+73        <activity
+73-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:48:9-50:40
+74            android:name="com.example.skynie.views.SeatsActivity"
+74-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:49:13-48
+75            android:exported="false" />
+75-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:50:13-37
+76        <activity
+76-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:51:9-53:40
+77            android:name="com.example.skynie.views.BookingActivity"
+77-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:52:13-50
+78            android:exported="false" />
+78-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:53:13-37
+79        <activity
+79-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:54:9-56:40
+80            android:name="com.example.skynie.views.FilmDetailsActivity"
+80-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:55:13-54
+81            android:exported="false" />
+81-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:56:13-37
+82        <activity
+82-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:57:9-59:40
+83            android:name="com.example.skynie.views.VerifyOTP_Activity"
+83-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:58:13-53
+84            android:exported="false" />
+84-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:59:13-37
+85        <activity
+85-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:60:9-62:40
+86            android:name="com.example.skynie.views.ForgotPasswordActivity"
+86-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:61:13-57
+87            android:exported="false" />
+87-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:62:13-37
+88        <activity
+88-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:63:9-65:40
+89            android:name="com.example.skynie.views.SignupActivity"
+89-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:64:13-49
+90            android:exported="false" />
+90-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:65:13-37
+91        <activity
+91-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:66:9-68:40
+92            android:name="com.example.skynie.views.LoginActivity"
+92-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:67:13-48
+93            android:exported="false" />
+93-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:68:13-37
+94        <activity
+94-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:69:9-71:40
+95            android:name="com.example.skynie.views.AuthActivity"
+95-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:70:13-47
+96            android:exported="false" />
+96-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:71:13-37
+97        <activity
+97-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:72:9-74:40
+98            android:name="com.example.skynie.views.OnboardingActivity"
+98-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:73:13-53
+99            android:exported="false" />
+99-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:74:13-37
+100        <activity
+100-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:75:9-83:20
+101            android:name="com.example.skynie.views.SplashActivity"
+101-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:76:13-49
+102            android:exported="true" >
+102-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:77:13-36
+103            <intent-filter>
+103-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:78:13-82:29
+104                <action android:name="android.intent.action.MAIN" />
+104-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:79:17-69
+104-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:79:25-66
+105
+106                <category android:name="android.intent.category.LAUNCHER" />
+106-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:81:17-77
+106-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:81:27-74
+107            </intent-filter>
+108        </activity> <!-- Facebook App ID -->
+109        <meta-data
+109-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:84:9-86:55
+110            android:name="com.facebook.sdk.ApplicationId"
+110-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:85:13-58
+111            android:value="@string/facebook_app_id" /> <!-- Facebook Client Token -->
+111-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:86:13-52
+112        <meta-data
+112-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:87:9-89:64
+113            android:name="com.facebook.sdk.ClientToken"
+113-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:88:13-56
+114            android:value="2d2634232a19691f7c1014e851e5b1f0" /> <!-- Facebook Login Activity -->
+114-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:89:13-61
+115        <activity
+115-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:90:9-93:48
+116            android:name="com.facebook.FacebookActivity"
+116-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:91:13-57
+117            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+117-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:92:13-96
+118            android:label="@string/app_name"
+118-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:93:13-45
+119            android:theme="@style/com_facebook_activity_theme" />
+119-->[com.facebook.android:facebook-common:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\c9b207c931e392aab5d0502f9994b911\workspace\transformed\facebook-common-16.3.0\AndroidManifest.xml:25:13-63
+120        <activity
+120-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:94:9-105:20
+121            android:name="com.facebook.CustomTabActivity"
+121-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:95:13-58
+122            android:exported="true" >
+122-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:96:13-36
+123            <intent-filter>
+123-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:97:13-104:29
+124                <action android:name="android.intent.action.VIEW" />
+124-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:98:17-69
+124-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:98:25-66
+125
+126                <category android:name="android.intent.category.DEFAULT" />
+126-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:100:17-76
+126-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:100:27-73
+127                <category android:name="android.intent.category.BROWSABLE" />
+127-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:101:17-78
+127-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:101:27-75
+128
+129                <data android:scheme="@string/fb_login_protocol_scheme" />
+129-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:103:17-75
+129-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:103:23-72
+130            </intent-filter>
+131            <intent-filter>
+131-->[com.facebook.android:facebook-common:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\c9b207c931e392aab5d0502f9994b911\workspace\transformed\facebook-common-16.3.0\AndroidManifest.xml:31:13-40:29
+132                <action android:name="android.intent.action.VIEW" />
+132-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:98:17-69
+132-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:98:25-66
+133
+134                <category android:name="android.intent.category.DEFAULT" />
+134-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:100:17-76
+134-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:100:27-73
+135                <category android:name="android.intent.category.BROWSABLE" />
+135-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:101:17-78
+135-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:101:27-75
+136
+137                <data
+137-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:103:17-75
+138                    android:host="cct.com.example.skynie"
+139                    android:scheme="fbconnect" />
+139-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:103:23-72
+140            </intent-filter>
+141        </activity> <!-- Google Services -->
+142        <meta-data
+142-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:106:9-108:69
+143            android:name="com.google.android.gms.version"
+143-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:107:13-58
+144            android:value="@integer/google_play_services_version" />
+144-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:108:13-66
+145
+146        <activity android:name="com.facebook.CustomTabMainActivity" />
+146-->[com.facebook.android:facebook-common:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\c9b207c931e392aab5d0502f9994b911\workspace\transformed\facebook-common-16.3.0\AndroidManifest.xml:26:9-71
+146-->[com.facebook.android:facebook-common:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\c9b207c931e392aab5d0502f9994b911\workspace\transformed\facebook-common-16.3.0\AndroidManifest.xml:26:19-68
+147        <activity
+147-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:29:9-46:20
+148            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+148-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:30:13-80
+149            android:excludeFromRecents="true"
+149-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:31:13-46
+150            android:exported="true"
+150-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:32:13-36
+151            android:launchMode="singleTask"
+151-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:33:13-44
+152            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+152-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:34:13-72
+153            <intent-filter>
+153-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:35:13-45:29
+154                <action android:name="android.intent.action.VIEW" />
+154-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:98:17-69
+154-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:98:25-66
+155
+156                <category android:name="android.intent.category.DEFAULT" />
+156-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:100:17-76
+156-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:100:27-73
+157                <category android:name="android.intent.category.BROWSABLE" />
+157-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:101:17-78
+157-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:101:27-75
+158
+159                <data
+159-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:103:17-75
+160                    android:host="firebase.auth"
+161                    android:path="/"
+162                    android:scheme="genericidp" />
+162-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:103:23-72
+163            </intent-filter>
+164        </activity>
+165        <activity
+165-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:47:9-64:20
+166            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+166-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:48:13-79
+167            android:excludeFromRecents="true"
+167-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:49:13-46
+168            android:exported="true"
+168-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:50:13-36
+169            android:launchMode="singleTask"
+169-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:51:13-44
+170            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+170-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:52:13-72
+171            <intent-filter>
+171-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:53:13-63:29
+172                <action android:name="android.intent.action.VIEW" />
+172-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:98:17-69
+172-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:98:25-66
+173
+174                <category android:name="android.intent.category.DEFAULT" />
+174-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:100:17-76
+174-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:100:27-73
+175                <category android:name="android.intent.category.BROWSABLE" />
+175-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:101:17-78
+175-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:101:27-75
+176
+177                <data
+177-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:103:17-75
+178                    android:host="firebase.auth"
+179                    android:path="/"
+180                    android:scheme="recaptcha" />
+180-->C:\Users\5A_Traders\AndroidStudioProjects\Skynie\app\src\main\AndroidManifest.xml:103:23-72
+181            </intent-filter>
+182        </activity>
+183
+184        <service
+184-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:66:9-72:19
+185            android:name="com.google.firebase.components.ComponentDiscoveryService"
+185-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:67:13-84
+186            android:directBootAware="true"
+186-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:32:13-43
+187            android:exported="false" >
+187-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:68:13-37
+188            <meta-data
+188-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:69:13-71:85
+189                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+189-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:70:17-109
+190                android:value="com.google.firebase.components.ComponentRegistrar" />
+190-->[com.google.firebase:firebase-auth:24.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\0cc0b21b51d7402524c843f96124ea31\workspace\transformed\firebase-auth-24.0.1\AndroidManifest.xml:71:17-82
+191            <meta-data
+191-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:29:13-31:85
+192                android:name="com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar"
+192-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:30:17-120
+193                android:value="com.google.firebase.components.ComponentRegistrar" />
+193-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:31:17-82
+194            <meta-data
+194-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:32:13-34:85
+195                android:name="com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar"
+195-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:33:17-109
+196                android:value="com.google.firebase.components.ComponentRegistrar" />
+196-->[com.google.firebase:firebase-database:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\d14572106fcea6e555eeb7ecc64e597c\workspace\transformed\firebase-database-22.0.1\AndroidManifest.xml:34:17-82
+197            <meta-data
+197-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:35:13-37:85
+198                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+198-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:36:17-109
+199                android:value="com.google.firebase.components.ComponentRegistrar" />
+199-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:37:17-82
+200        </service>
+201        <service
+201-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+202            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+202-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+203            android:enabled="true"
+203-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+204            android:exported="false" >
+204-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+205            <meta-data
+205-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+206                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+206-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+207                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+207-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+208        </service>
+209
+210        <activity
+210-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+211            android:name="androidx.credentials.playservices.HiddenActivity"
+211-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+212            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+212-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+213            android:enabled="true"
+213-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+214            android:exported="false"
+214-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+215            android:fitsSystemWindows="true"
+215-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+216            android:theme="@style/Theme.Hidden" >
+216-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\2639cbe8ec40489cacf6ea0e2ba76df0\workspace\transformed\credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+217        </activity>
+218        <activity
+218-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+219            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+219-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+220            android:excludeFromRecents="true"
+220-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+221            android:exported="false"
+221-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+222            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+222-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+223        <!--
+224            Service handling Google Sign-In user revocation. For apps that do not integrate with
+225            Google Sign-In, this service will never be started.
+226        -->
+227        <service
+227-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+228            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+228-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+229            android:exported="true"
+229-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+230            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+230-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+231            android:visibleToInstantApps="true" />
+231-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\950f07fca2da49b8378a382db839e5c7\workspace\transformed\play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+232
+233        <provider
+233-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:23:9-28:39
+234            android:name="com.google.firebase.provider.FirebaseInitProvider"
+234-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:24:13-77
+235            android:authorities="com.example.skynie.firebaseinitprovider"
+235-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:25:13-72
+236            android:directBootAware="true"
+236-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:26:13-43
+237            android:exported="false"
+237-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:27:13-37
+238            android:initOrder="100" />
+238-->[com.google.firebase:firebase-common:22.0.1] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\9b08ebb983d6e1114b155b08061cdb49\workspace\transformed\firebase-common-22.0.1\AndroidManifest.xml:28:13-36
+239
+240        <activity
+240-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\28135bd804107dbe624425dbe7a2379e\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+241            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+241-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\28135bd804107dbe624425dbe7a2379e\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+242            android:exported="false"
+242-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\28135bd804107dbe624425dbe7a2379e\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+243            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+243-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\28135bd804107dbe624425dbe7a2379e\workspace\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+244
+245        <provider
+245-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+246            android:name="androidx.startup.InitializationProvider"
+246-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+247            android:authorities="com.example.skynie.androidx-startup"
+247-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+248            android:exported="false" >
+248-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+249            <meta-data
+249-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+250                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+250-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+251                android:value="androidx.startup" />
+251-->[androidx.emoji2:emoji2:1.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\314dca7affcf4f824e1057e8b2db64b4\workspace\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+252            <meta-data
+252-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\e5fb0cc64bc596143b7062095625e811\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+253                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+253-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\e5fb0cc64bc596143b7062095625e811\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+254                android:value="androidx.startup" />
+254-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\e5fb0cc64bc596143b7062095625e811\workspace\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+255            <meta-data
+255-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+256                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+256-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+257                android:value="androidx.startup" />
+257-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+258        </provider>
+259        <!--
+260         The initialization ContentProvider will call FacebookSdk.sdkInitialize automatically
+261         with the application context. This config is merged in with the host app's manifest,
+262         but there can only be one provider with the same authority activated at any given
+263         point; so if the end user has two or more different apps that use Facebook SDK, only the
+264         first one will be able to use the provider. To work around this problem, we use the
+265         following placeholder in the authority to identify each host application as if it was
+266         a completely different provider.
+267        -->
+268        <provider
+268-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:29:9-32:40
+269            android:name="com.facebook.internal.FacebookInitProvider"
+269-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:30:13-70
+270            android:authorities="com.example.skynie.FacebookInitProvider"
+270-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:31:13-72
+271            android:exported="false" />
+271-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:32:13-37
+272
+273        <receiver
+273-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:34:9-40:20
+274            android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver"
+274-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:35:13-86
+275            android:exported="false" >
+275-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:36:13-37
+276            <intent-filter>
+276-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:37:13-39:29
+277                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED" />
+277-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:38:17-95
+277-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:38:25-92
+278            </intent-filter>
+279        </receiver>
+280        <receiver
+280-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:41:9-47:20
+281            android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver"
+281-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:42:13-118
+282            android:exported="false" >
+282-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:43:13-37
+283            <intent-filter>
+283-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:44:13-46:29
+284                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED" />
+284-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:45:17-103
+284-->[com.facebook.android:facebook-core:16.3.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\6503a01e731de4a6f69ef1bde4de88e9\workspace\transformed\facebook-core-16.3.0\AndroidManifest.xml:45:25-100
+285            </intent-filter>
+286        </receiver>
+287        <receiver
+287-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+288            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+288-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+289            android:directBootAware="false"
+289-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+290            android:enabled="true"
+290-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+291            android:exported="true"
+291-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+292            android:permission="android.permission.DUMP" >
+292-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+293            <intent-filter>
+293-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+294                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+294-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+294-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+295            </intent-filter>
+296            <intent-filter>
+296-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+297                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+297-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+297-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+298            </intent-filter>
+299            <intent-filter>
+299-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+300                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+300-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+300-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+301            </intent-filter>
+302            <intent-filter>
+302-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+303                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+303-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+303-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\605c79783d5be5729866c0ccd307ab7e\workspace\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+304            </intent-filter>
+305        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+306        <activity
+306-->[com.google.android.play:core-common:2.0.3] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\b69f40f22094e1b25987d90f47644224\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+307            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+307-->[com.google.android.play:core-common:2.0.3] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\b69f40f22094e1b25987d90f47644224\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:15:13-93
+308            android:exported="false"
+308-->[com.google.android.play:core-common:2.0.3] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\b69f40f22094e1b25987d90f47644224\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:16:13-37
+309            android:stateNotNeeded="true"
+309-->[com.google.android.play:core-common:2.0.3] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\b69f40f22094e1b25987d90f47644224\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:17:13-42
+310            android:theme="@style/Theme.PlayCore.Transparent" />
+310-->[com.google.android.play:core-common:2.0.3] C:\Users\5A_Traders\.gradle\caches\9.1.0\transforms\b69f40f22094e1b25987d90f47644224\workspace\transformed\core-common-2.0.3\AndroidManifest.xml:18:13-62
+311    </application>
+312
+313</manifest>
