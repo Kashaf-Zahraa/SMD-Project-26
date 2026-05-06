@@ -36,7 +36,7 @@ import java.util.concurrent.Executors;
 
 public class AIChatFragment extends Fragment {
 
-    private static final String OPENROUTER_API_KEY = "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";
+    private static final String OPENROUTER_API_KEY = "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";
     private static final String API_URL = "https://openrouter.ai/api/v1/chat/completions";
 
     private RecyclerView rvChatMessages;  // ← YE LINE MISSING THI

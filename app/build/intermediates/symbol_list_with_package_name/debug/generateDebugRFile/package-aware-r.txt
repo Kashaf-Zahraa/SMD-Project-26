@@ -266,7 +266,6 @@ id switchPush
 id thumbnailContainer
 id topBar
 id tvAiMessage
-id tvAllGenres
 id tvAmount
 id tvAudioFormat
 id tvCinemaAddress

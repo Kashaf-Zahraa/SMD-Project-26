@@ -336,15 +336,7 @@
                             android:textStyle="bold"
                             android:fontFamily="@font/poppins_semibold" />
 
-                        <TextView
-                            android:id="@+id/tvAllGenres"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_alignParentEnd="true"
-                            android:text="@string/all"
-                            android:textColor="#E50914"
-                            android:textSize="13sp"
-                            android:fontFamily="@font/poppins_regular" />
+
                     </RelativeLayout>
 
                     <HorizontalScrollView
@@ -616,22 +608,19 @@
             app:labelVisibilityMode="unlabeled"
             app:menu="@menu/bottom_nav_menu" />
 
-        <!-- Loading Overlay — sab ke ooper dikhta hai -->
+        <!-- Loading Overlay - Screen center mein spinner -->
         <FrameLayout
             android:id="@+id/loadingOverlay"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:background="#121212"
-            android:visibility="visible">
+            android:visibility="visible"
+            android:gravity="center_horizontal">
 
-            <!-- App Logo -->
-
-            <!-- Spinner -->
             <ProgressBar
                 android:layout_width="48dp"
                 android:layout_height="48dp"
-                android:layout_gravity="center"
-                android:layout_marginTop="80dp"
+                android:layout_gravity="center_horizontal|center_vertical"
                 android:indeterminateTint="#E53935" />
 
         </FrameLayout>

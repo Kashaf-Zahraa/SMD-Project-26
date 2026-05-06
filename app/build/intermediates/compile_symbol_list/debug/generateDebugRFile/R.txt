@@ -265,7 +265,6 @@ int id switchPush 0x0
 int id thumbnailContainer 0x0
 int id topBar 0x0
 int id tvAiMessage 0x0
-int id tvAllGenres 0x0
 int id tvAmount 0x0
 int id tvAudioFormat 0x0
 int id tvCinemaAddress 0x0

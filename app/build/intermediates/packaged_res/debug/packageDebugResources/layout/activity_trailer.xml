@@ -95,29 +95,29 @@
                     android:focusable="true">
 
                     <!-- Red play circle -->
-<!--                    <FrameLayout-->
-<!--                        android:layout_width="64dp"-->
-<!--                        android:layout_height="64dp"-->
-<!--                        android:background="@drawable/circle_red_bg">-->
+                    <!--                    <FrameLayout-->
+                    <!--                        android:layout_width="64dp"-->
+                    <!--                        android:layout_height="64dp"-->
+                    <!--                        android:background="@drawable/circle_red_bg">-->
 
-<!--                        <ImageView-->
-<!--                            android:layout_width="28dp"-->
-<!--                            android:layout_height="28dp"-->
-<!--                            android:layout_gravity="center"-->
-<!--                            android:src="@drawable/ic_play"-->
-<!--                            android:contentDescription="Play"-->
-<!--                            app:tint="#FFFFFF" />-->
+                    <!--                        <ImageView-->
+                    <!--                            android:layout_width="28dp"-->
+                    <!--                            android:layout_height="28dp"-->
+                    <!--                            android:layout_gravity="center"-->
+                    <!--                            android:src="@drawable/ic_play"-->
+                    <!--                            android:contentDescription="Play"-->
+                    <!--                            app:tint="#FFFFFF" />-->
 
-<!--                    </FrameLayout>-->
+                    <!--                    </FrameLayout>-->
 
-<!--                    <TextView-->
-<!--                        android:layout_width="wrap_content"-->
-<!--                        android:layout_height="wrap_content"-->
-<!--                        android:layout_marginTop="40dp"-->
-<!--                        android:text="Loading Trailer ..."-->
-<!--                        android:textColor="#FFFFFF"-->
-<!--                        android:textSize="13sp"-->
-<!--                        android:fontFamily="@font/poppins_semibold" />-->
+                    <!--                    <TextView-->
+                    <!--                        android:layout_width="wrap_content"-->
+                    <!--                        android:layout_height="wrap_content"-->
+                    <!--                        android:layout_marginTop="40dp"-->
+                    <!--                        android:text="Loading Trailer ..."-->
+                    <!--                        android:textColor="#FFFFFF"-->
+                    <!--                        android:textSize="13sp"-->
+                    <!--                        android:fontFamily="@font/poppins_semibold" />-->
 
                 </LinearLayout>
 

@@ -92,34 +92,7 @@
                     android:gravity="center"
                     android:padding="16dp"
                     android:clickable="true"
-                    android:focusable="true">
-
-                    <!-- Red play circle -->
-<!--                    <FrameLayout-->
-<!--                        android:layout_width="64dp"-->
-<!--                        android:layout_height="64dp"-->
-<!--                        android:background="@drawable/circle_red_bg">-->
-
-<!--                        <ImageView-->
-<!--                            android:layout_width="28dp"-->
-<!--                            android:layout_height="28dp"-->
-<!--                            android:layout_gravity="center"-->
-<!--                            android:src="@drawable/ic_play"-->
-<!--                            android:contentDescription="Play"-->
-<!--                            app:tint="#FFFFFF" />-->
-
-<!--                    </FrameLayout>-->
-
-<!--                    <TextView-->
-<!--                        android:layout_width="wrap_content"-->
-<!--                        android:layout_height="wrap_content"-->
-<!--                        android:layout_marginTop="40dp"-->
-<!--                        android:text="Loading Trailer ..."-->
-<!--                        android:textColor="#FFFFFF"-->
-<!--                        android:textSize="13sp"-->
-<!--                        android:fontFamily="@font/poppins_semibold" />-->
-
-                </LinearLayout>
+                    android:focusable="true" />
 
             </FrameLayout>
 
@@ -167,24 +140,13 @@
                         android:paddingBottom="3dp" />
 
                     <TextView
-                        android:id="@+id/tvSeeMore"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_alignParentEnd="true"
-                        android:layout_centerVertical="true"
-                        android:text="See more ›"
-                        android:textColor="#AAAAAA"
-                        android:textSize="12sp"
-                        android:fontFamily="@font/poppins_regular" />
-
-                    <TextView
                         android:id="@+id/tvMovieTitle"
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_toEndOf="@id/badgeNew"
-                        android:layout_toStartOf="@id/tvSeeMore"
                         android:layout_centerVertical="true"
                         android:layout_marginStart="8dp"
+                        android:layout_alignParentEnd="true"
                         android:text="Movie Title"
                         android:textColor="#FFFFFF"
                         android:textSize="22sp"

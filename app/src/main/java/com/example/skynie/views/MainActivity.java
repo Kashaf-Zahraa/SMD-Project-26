@@ -560,8 +560,7 @@ public class MainActivity extends AppCompatActivity {
         LinearLayout chipAction = findViewById(R.id.chipAction);
         if (chipAction != null) chipAction.setOnClickListener(v -> filterOurPickByGenre("Action"));
 
-        TextView tvAllGenres = findViewById(R.id.tvAllGenres);
-        if (tvAllGenres != null) tvAllGenres.setOnClickListener(v -> {});
+
 
         // MENU BUTTON - Opens Drawer
         ImageButton btnMenu = findViewById(R.id.btnMenu);
